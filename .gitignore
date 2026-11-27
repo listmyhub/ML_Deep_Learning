@@ -1,0 +1,7 @@
+.idea/
+_pycache_/
+.venv/
+venv/
+*.pyc
+data/
+model/
